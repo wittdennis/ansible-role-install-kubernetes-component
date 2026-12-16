@@ -2,6 +2,15 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [2.0.28](https://github.com/wittdennis/ansible-role-install-kubernetes-component/compare/d67eeefca8723d5ed8f25adfb5e89cad8912ceb9..2.0.28) - 2026-12-16
+#### Bug Fixes
+- (**deps**) update dependency kubernetes/kubernetes to v1.38.0 - ([6c469c5](https://github.com/wittdennis/ansible-role-install-kubernetes-component/commit/6c469c5b67448cded9b65df693421089f8574da6)) - wittdennis-renovate[bot]
+#### Continuous Integration
+- (**deps**) update wittdennis/pipelines action to v2.0.82 - ([e2e7bf4](https://github.com/wittdennis/ansible-role-install-kubernetes-component/commit/e2e7bf4039ae1443fb467154b72d4b5bdac85c55)) - wittdennis-renovate[bot]
+- (**deps**) update wittdennis/pipelines action to v2.0.81 - ([d67eeef](https://github.com/wittdennis/ansible-role-install-kubernetes-component/commit/d67eeefca8723d5ed8f25adfb5e89cad8912ceb9)) - wittdennis-renovate[bot]
+
+- - -
+
 ## [2.0.27](https://github.com/wittdennis/ansible-role-install-kubernetes-component/compare/6ccc376d98c6a213cc469e5272bf894aaf4fac32..2.0.27) - 2026-12-10
 #### Bug Fixes
 - (**deps**) update dependency kubernetes/kubernetes to v1.37.4 - ([8e0dd57](https://github.com/wittdennis/ansible-role-install-kubernetes-component/commit/8e0dd579dc7b23126ec4acfd98a8ffea029f5bc7)) - wittdennis-renovate[bot]
